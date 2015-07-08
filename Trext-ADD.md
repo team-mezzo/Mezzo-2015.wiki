@@ -40,7 +40,7 @@ Users should feel freed of burden after they use the app.
 	(could just be a push notification, and app screen itself doesn't show confirmation)
 3. on the recipient's side, two to three notifications:
 	1. ___ has started his trip to ___
-	(2. ___ is going to be __ minutes late to ___) -- only if ETA field is filled out
+	2. (___ is going to be __ minutes late to ___) -- only if ETA field is filled out
 	3. ___ has arrived at ___
 
 ## View/View Controllers/Classes
