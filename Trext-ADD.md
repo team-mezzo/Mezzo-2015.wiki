@@ -14,7 +14,15 @@ Trext is an app that lets people automatically notify their contacts when they h
 
 # Technical
 ## External Services
+* built in messaging system (iMessage for iOS) or Twilio for SMS
+* built in iOS location tracking
+* smart sesarch bar for locations
+* potentially access to calendar
+* potentially redirect to favorite mapping app based on destination
+
 ## Screens
+1. 
+
 ## View/View Controllers/Classes
 ## Data Models
 
