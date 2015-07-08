@@ -1,6 +1,14 @@
 # Objective
+Trext is an app that lets people automatically notify their contacts when they have arrived at a certain location via text.
 
 # Audience
+* audience use cases:
+  * teens who have growing transportation independence but still need to check in with their parents
+  * working-age adults who need to get to time-sensitive work-related meetings
+  * young adult friends who are meeting up but coming from different modes of transportation
+* don't have a lot of time to set up the app (otherwise they would just text people already)
+* mostly teens and youngish adults, so not a lot of disposable income
+* pretty open to new technologies
 
 # Experience
 
