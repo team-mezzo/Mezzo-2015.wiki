@@ -20,10 +20,13 @@ Sample pitch 2: Have you ever had to throw out food that you think could have be
 - Community Plates - donations coordinated through website, so no instant notifications
 
 **UX for organizations** *(from the POV of Joe, tri-city’s op’s manager)*
+
 1. Joe hears about Mezzo by word of mouth (or from us initially) and decides to download the app.
 2. Signup: Joe will have to input Tri-city’s information, including official email, EIN, location, etc. *(Would be better if Mezzo could figure out info based on name/location - yelp, google maps)*
 3. Ideally, we convince Joe to call/email their partner donors (non-recurring) and request that they download Mezzo as well. **INSERT SOME KIND OF ON-BOARDING?** After all emails are sent, Joe will leave the app alone until he receives a notification later.
+
 ---
+
 3. At 10:32 am the next day, Joe will receive a push notification: “Jane from Safeway has a donation to offer: [photo] Swipe to see more.”
 4. If Joe swipes, a screen will pop up showing a description of the donation along with a photo, the suggested pickup time, location and two buttons: Claim Jane’s donation or No, Thanks. If Joe doesn’t swipe, this screen is the first one that displays when the app is opened.
 5. Regardless which button Joe selects, the next screen that appears will be the donationsTVC screen. If Joe selects the donation he just created, it’ll take him to a new messaging screen with Jane, where they can smoothly connect and work out logistics.
@@ -31,7 +34,8 @@ Sample pitch 2: Have you ever had to throw out food that you think could have be
 7. Joe and Jane can still keep in touch even after the donation has finished through the messaging feature, fostering long-lasting relationships and allowing Jane to see the impact her donation made on the organization she donated to.
 
 **UX for stores who already donate, but not consistently** *(from the POV of Jane, a local Safeway’s manager)*
-0.Jane has already donated to one or two food banks, and they have told her about an app (Mezzo) to help make her side of the process easier. 
+
+0. Jane has already donated to one or two food banks, and they have told her about an app (Mezzo) to help make her side of the process easier. 
 1. She downloaded the app when they told her about it, and added her information (name of business, EIN, location)
 2. Today, Jane has some surplus food in her grocery store that she would like to donate. She pulls out her phone from her pocket and opens the app, which prompts her to enter a description of her donation, add a photo, and send the request.
 3. A few minutes later, she receives a notification that Tri-City Volunteers food bank has accepted her donation and will be arriving in a few minutes. Woohoo! 
@@ -51,18 +55,20 @@ Sample pitch 2: Have you ever had to throw out food that you think could have be
 
 ### Screens
 **ASSUMING ONE-TIME**
+
 1. (for donors) a field to enter short description (limited character count) of available food donation, time of donation, option to insert a picture, button to send request
 2. (for food banks) the current donation request's description and/or picture, location and/or name of the food vendor, and buttons to accept of decline the request
 3. (for both) a messaging tab that auto-generates threads based on who the users have engaged in a donation with
   - system generated messages in those threads record the history of donations
   - donors and food banks are free to message each other within the app
 
-SEE SCREEN DRAWINGS FOR [DONOR](https://drive.google.com/open?id=0ByOxu-41auehY2NkdWI4aC16dEE) AND [ORG](https://drive.google.com/open?id=0ByOxu-41aueheGRNM3Q1aFcxQVE) POV AT THE BOTTOM OF THE PAGE
+SCREEN DRAWINGS FOR [DONOR](https://drive.google.com/open?id=0ByOxu-41auehY2NkdWI4aC16dEE) AND [ORG](https://drive.google.com/open?id=0ByOxu-41aueheGRNM3Q1aFcxQVE) POV
 
 
 ### View/View Controllers/Classes
 **DONOR POV**
 **Tab Bar Controller:**
+
 1. new donation screen (add a new donation or view the details of your current request)
 2. **Navigation Controller**: 
   1. all messages screen
@@ -70,6 +76,7 @@ SEE SCREEN DRAWINGS FOR [DONOR](https://drive.google.com/open?id=0ByOxu-41auehY2
 
 **ORG POV**
 **Tab Bar Controller:**
+
 1. donations screen
   1. list of all future donations that have been accepted
   2. overlaid: new offer screen with details and ability to claim or decline
