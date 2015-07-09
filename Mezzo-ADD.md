@@ -20,6 +20,7 @@ To reduce food waste by improving and unifying communication channels between fo
 # Experience
 **similar apps:**
 - Feeding Forward
+- Community Plates
 
 # Technical
 ### External Services
