@@ -40,7 +40,7 @@ To reduce food waste by improving and unifying communication channels between fo
 
 **UX for stores who already donate, but not consistently** *(from the POV of Jane, a local Safeway’s manager)*
 
-0.Jane has already donated to one or two food banks, and they have told her about an app (Mezzo) to help make her side of the process easier. 
+0. Jane has already donated to one or two food banks, and they have told her about an app (Mezzo) to help make her side of the process easier. 
 1. She downloaded the app when they told her about it, and added her information (name of business, EIN, location)
 2. Today, Jane has some surplus food in her grocery store that she would like to donate. She pulls out her phone from her pocket and opens the app, which prompts her to enter a description of her donation, add a photo, and send the request.
 3. A few minutes later, she receives a notification that Tri-City Volunteers food bank has accepted her donation and will be arriving in a few minutes. Woohoo! 
