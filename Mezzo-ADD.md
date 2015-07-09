@@ -8,16 +8,11 @@ Sample pitch 1: Did you know that about 30% of the food produced in America neve
 
 Sample pitch 2: Have you ever had to throw out food that you think could have been given to someone in need? You're not alone: a lot of grocery store owners feel the same way about food that they haven't been able to sell and get off their shelves. Just like you, they don't want to throw the food out, but when they try to donate it, they have no idea where to begin – who to call? what non-profits there are nearby? Our app Mezzo lets grocery stores with extra food quickly find local food banks to donate to, thus leveraging the existing network of willing donors to significantly shrink the amount of food that gets wasted
 
-**ASSUMING RECURRING**
-To reduce food waste by improving and unifying communication channels between food banks and their regular donors. 
-
 # Audience
 **ASSUMING ONE-TIME**
 - grocery stores, bakeries, and other food vendors with donate-able surplus food on a semi-regular basis (anywhere from once or twice a week to a few times a month)
    - do not already have regular donations scheduled with any one food bank
 - Mezzo specifically targets the managers of these food vendors
-
-**ASSUMING RECURRING**
 
 # Experience
 **similar apps:**
@@ -25,22 +20,18 @@ To reduce food waste by improving and unifying communication channels between fo
 - Community Plates - donations coordinated through website, so no instant notifications
 
 **UX for organizations** *(from the POV of Joe, tri-city’s op’s manager)*
-
 1. Joe hears about Mezzo by word of mouth (or from us initially) and decides to download the app.
 2. Signup: Joe will have to input Tri-city’s information, including official email, EIN, location, etc. *(Would be better if Mezzo could figure out info based on name/location - yelp, google maps)*
-3. Ideally, we convince Joe to call/email their partner donors (non-recurring) and request that they download Mezzo as well. **INSERT SOME KIND OF ON-BOARDING?** After all emails are sent, Joe will leave the app alone until he receives a notification later.
-
+2. Ideally, we convince Joe to call/email their partner donors (non-recurring) and request that they download Mezzo as well. **INSERT SOME KIND OF ON-BOARDING?** After all emails are sent, Joe will leave the app alone until he receives a notification later.
 ---
-
-4. At 10:32 am the next day, Joe will receive a push notification: “Jane from Safeway has a donation to offer: [photo] Swipe to see more.”
-5. If Joe swipes, a screen will pop up showing a description of the donation along with a photo, the suggested pickup time, location and two buttons: Claim Jane’s donation or No, Thanks. If Joe doesn’t swipe, this screen is the first one that displays when the app is opened.
-6. Regardless which button Joe selects, the next screen that appears will be the donationsTVC screen. If Joe selects the donation he just created, it’ll take him to a new messaging screen with Jane, where they can smoothly connect and work out logistics.
-7. 30 minutes before the donation’s scheduled pickup time, Joe will receive a reminder in the form of a push notification. Joe will send out one of his food pickup drivers or go out himself to receive the donation. 10 minutes after the donation pickup time has passed, the donation will be marked as completed.
-8. Joe and Jane can still keep in touch even after the donation has finished through the messaging feature, fostering long-lasting relationships and allowing Jane to see the impact her donation made on the organization she donated to.
+3. At 10:32 am the next day, Joe will receive a push notification: “Jane from Safeway has a donation to offer: [photo] Swipe to see more.”
+4. If Joe swipes, a screen will pop up showing a description of the donation along with a photo, the suggested pickup time, location and two buttons: Claim Jane’s donation or No, Thanks. If Joe doesn’t swipe, this screen is the first one that displays when the app is opened.
+5. Regardless which button Joe selects, the next screen that appears will be the donationsTVC screen. If Joe selects the donation he just created, it’ll take him to a new messaging screen with Jane, where they can smoothly connect and work out logistics.
+6. 30 minutes before the donation’s scheduled pickup time, Joe will receive a reminder in the form of a push notification. Joe will send out one of his food pickup drivers or go out himself to receive the donation. 10 minutes after the donation pickup time has passed, the donation will be marked as completed.
+7. Joe and Jane can still keep in touch even after the donation has finished through the messaging feature, fostering long-lasting relationships and allowing Jane to see the impact her donation made on the organization she donated to.
 
 **UX for stores who already donate, but not consistently** *(from the POV of Jane, a local Safeway’s manager)*
-
-0. Jane has already donated to one or two food banks, and they have told her about an app (Mezzo) to help make her side of the process easier. 
+0.Jane has already donated to one or two food banks, and they have told her about an app (Mezzo) to help make her side of the process easier. 
 1. She downloaded the app when they told her about it, and added her information (name of business, EIN, location)
 2. Today, Jane has some surplus food in her grocery store that she would like to donate. She pulls out her phone from her pocket and opens the app, which prompts her to enter a description of her donation, add a photo, and send the request.
 3. A few minutes later, she receives a notification that Tri-City Volunteers food bank has accepted her donation and will be arriving in a few minutes. Woohoo! 
@@ -49,13 +40,14 @@ To reduce food waste by improving and unifying communication channels between fo
 6. Next week, Jane will open the Mezzo app again to request another donation.
 
 **UX for stores who have never donated**
-
+[tbd]
 
 # Technical
 ### External Services
 - [Yelp API](https://www.yelp.com/developers/documentation/v2/overview)
 - [Jiver](http://jiver.io/ios-sdk/) or [PepperTalk](http://developers.getpeppertalk.com/ios/)
 - Alarm/Push notification library
+- location library, built in GPS
 
 ### Screens
 **ASSUMING ONE-TIME**
@@ -103,27 +95,51 @@ see [LucidChart diagram](https://www.lucidchart.com/invitations/accept/0839c9a8-
 # MVP Milestones
 ### Week 3
 - contact potential donors + organizations
+  - find potential donors and begin reaching out to introduce them to our product and get feedback
+  - reach out to more local organizations like Tri-City
+- paper prototype + test
 - create more detailed wireframes
-- research Jiver SDK + import necessary frameworks
-- restructure storyboard + VC’s
+- review container view implementation
+- restructure storyboard + initial VC’s
+- set up prototype users (org + donor) for demos
 
 ### iOS Dev Camp
-- wire up all potential segues in storyboard (don’t need to implement necessarily)
-
+- set up container view
+- work on new donation offer screens for both org + donor
+- start donation handler
+- simple revised pitch deck?
 
 ### Week 4
-- 
+- research Jiver SDK + import necessary frameworks
+- high res prototype
+- send donation request to nearest food banks
+- finish table view display of all donations and finish donation handler
+- finalize messaging framework and begin development
+- continue contacting donors and organizations
+  - video call with potential donors
+  - video call with Tri-City
+  - video call with 2 organizations similar to Tri-City
 
 ### Week 5
+- finish messaging feature development (add in system messages)
+- work on sign up process
 - set up analytics
 - research Yelp API if time
+- solidify group of testers (3 orgs + 3 donors)
 
 ### Week 6
-- 
+- touch base with testers: run thru app with users
+- last minute bug fixes
 - **PILOT STARTS** on Wednesday (flexible)
 
 ### Week 7
-- 
+- incorporate feedback from pilot
+- continue researching and potentially implementing Yelp API
+  - incorporate business hours to filter which food banks get contacted
+  - location of business during signup can be automatically searched
 
 ### Week 8
-- 
+- incorporate feedback from pilot
+- work on submitting to app store, search engine optimization
+- prepare pitch materials for Demo Day 
+- practice pitch
