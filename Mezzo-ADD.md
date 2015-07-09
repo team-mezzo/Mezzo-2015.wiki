@@ -22,7 +22,7 @@ Sample pitch 2: Have you ever had to throw out food that you think could have be
 **UX for organizations** *(from the POV of Joe, tri-city’s op’s manager)*
 1. Joe hears about Mezzo by word of mouth (or from us initially) and decides to download the app.
 2. Signup: Joe will have to input Tri-city’s information, including official email, EIN, location, etc. *(Would be better if Mezzo could figure out info based on name/location - yelp, google maps)*
-2. Ideally, we convince Joe to call/email their partner donors (non-recurring) and request that they download Mezzo as well. **INSERT SOME KIND OF ON-BOARDING?** After all emails are sent, Joe will leave the app alone until he receives a notification later.
+3. Ideally, we convince Joe to call/email their partner donors (non-recurring) and request that they download Mezzo as well. **INSERT SOME KIND OF ON-BOARDING?** After all emails are sent, Joe will leave the app alone until he receives a notification later.
 ---
 3. At 10:32 am the next day, Joe will receive a push notification: “Jane from Safeway has a donation to offer: [photo] Swipe to see more.”
 4. If Joe swipes, a screen will pop up showing a description of the donation along with a photo, the suggested pickup time, location and two buttons: Claim Jane’s donation or No, Thanks. If Joe doesn’t swipe, this screen is the first one that displays when the app is opened.
