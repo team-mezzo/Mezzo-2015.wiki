@@ -1,6 +1,12 @@
 # Objective
+### ASSUMING ONE-TIME
+
+### ASSUMING RECURRING
 
 # Audience
+### ASSUMING ONE-TIME
+
+### ASSUMING RECURRING
 
 # Experience
 **similar apps:**
