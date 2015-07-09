@@ -19,11 +19,18 @@ To reduce food waste by improving and unifying communication channels between fo
 
 # Experience
 **similar apps:**
+- Feeding Forward
 
 # Technical
 ### External Services
 
 ### Screens
+**ASSUMING ONE-TIME**
+1. (for donors) a field to enter short description (limited character count) of available food donation, option to insert a picture, button to send request
+2. (for food banks) the current donation request's description and/or picture, location and/or name of the food vendor, and buttons to accept of decline the request
+3. (for both) a messaging tab that auto-generates threads based on who the users have engaged in a donation with
+  - system generated messages in those threads record the history of donations
+  - donors and food banks are free to message each other within the app
 
 ### View/View Controllers/Classes
 ### Data Models
